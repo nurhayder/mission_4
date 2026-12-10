@@ -12,7 +12,7 @@
 
 XOR is reversible when the same key is applied again:
 
-`(plaintext XOR key) XOR key = plaintext`
+
 
 
 
